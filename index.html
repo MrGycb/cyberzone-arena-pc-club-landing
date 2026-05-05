@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CyberZone Arena - современный ПК-клуб, киберспортивная арена и игровое пространство с мощными ПК, зонами, тарифами и бронированием."
+    />
+    <title>CyberZone Arena - твоя территория игры</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="logo" href="#home" aria-label="CyberZone Arena">
+        <span class="logo-mark">CZ</span>
+        <span>CyberZone Arena</span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" data-nav>
+        <a href="#home">Главная</a>
+        <a href="#zones">Залы</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#tournaments">Турниры</a>
+        <a href="#booking">Бронь</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="header-cta" href="#booking">Забронировать ПК</a>
+    </header>
+
+    <main>
+      <section class="hero section-grid" id="home">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">PC club / esports arena / gaming space</p>
+          <h1 class="glitch" data-text="CyberZone Arena — твоя территория игры">
+            CyberZone Arena — твоя территория игры
+          </h1>
+          <p class="hero-lead">
+            Мощные игровые ПК, атмосфера киберспорта и комфортные зоны для соло-игры,
+            командных матчей и турниров.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">Забронировать место</a>
+            <a class="btn btn-ghost" href="#pricing">Смотреть тарифы</a>
+          </div>
+          <div class="hero-stats" aria-label="Ключевые показатели клуба">
+            <span><strong>72</strong> игровых места</span>
+            <span><strong>240 Гц</strong> мониторы</span>
+            <span><strong>24/7</strong> доступ</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section benefits" aria-labelledby="benefits-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Почему выбирают нас</p>
+          <h2 id="benefits-title">Все для сильной игры</h2>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card reveal">
+            <i data-lucide="cpu"></i>
+            <h3>Мощные игровые ПК</h3>
+            <p>Сборки под актуальные шутеры, MOBA, battle royale и стриминг.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <i data-lucide="monitor-up"></i>
+            <h3>Мониторы 240 Гц</h3>
+            <p>Быстрая матрица, плавная картинка и честное преимущество в матчах.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <i data-lucide="armchair"></i>
+            <h3>Игровые кресла</h3>
+            <p>Комфорт для длинных сессий, тренировок и ночных пакетов.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <i data-lucide="wifi"></i>
+            <h3>Быстрый интернет</h3>
+            <p>Стабильный пинг, гигабитная сеть и резервный канал.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <i data-lucide="users"></i>
+            <h3>Командные зоны</h3>
+            <p>Отдельные комнаты для сквадов, буткемпов и закрытых матчей.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <i data-lucide="trophy"></i>
+            <h3>Турниры и ивенты</h3>
+            <p>Регулярные LAN-события, трансляции и локальные лиги.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <i data-lucide="cup-soda"></i>
+            <h3>Напитки и снеки</h3>
+            <p>Бар у стойки администратора, энергетики и быстрые перекусы.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section zones" id="zones" aria-labelledby="zones-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Игровые зоны</p>
+          <h2 id="zones-title">Выбери свой формат</h2>
+        </div>
+        <div class="zone-grid">
+          <article class="zone-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80"
+              alt="Игровая зона с мониторами и подсветкой"
+            />
+            <div>
+              <h3>Standard Zone</h3>
+              <p>Универсальные места для соло-игры, рейтинговых матчей и вечерних сессий.</p>
+              <ul>
+                <li>RTX 4070, Intel Core i7</li>
+                <li>240 Гц, механика, гарнитура</li>
+              </ul>
+              <div class="card-bottom">
+                <span>от 180 ₽/час</span>
+                <a href="#booking">Выбрать зону</a>
+              </div>
+            </div>
+          </article>
+          <article class="zone-card reveal featured">
+            <img
+              src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=900&q=80"
+              alt="Премиальная игровая станция с неоновой подсветкой"
+            />
+            <div>
+              <h3>Pro Zone</h3>
+              <p>Максимальная частота, топовая периферия и посадка для соревновательной игры.</p>
+              <ul>
+                <li>RTX 4080, Ryzen 7</li>
+                <li>Премиальная периферия, низкий input lag</li>
+              </ul>
+              <div class="card-bottom">
+                <span>от 260 ₽/час</span>
+                <a href="#booking">Выбрать зону</a>
+              </div>
+            </div>
+          </article>
+          <article class="zone-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80"
+              alt="VIP комната для игроков"
+            />
+            <div>
+              <h3>VIP Room</h3>
+              <p>Закрытая комната с диваном, отдельным светом, приватностью и сервисом.</p>
+              <ul>
+                <li>4 ПК Pro-класса</li>
+                <li>PlayStation, TV, персональный сервис</li>
+              </ul>
+              <div class="card-bottom">
+                <span>от 1200 ₽/час</span>
+                <a href="#booking">Выбрать зону</a>
+              </div>
+            </div>
+          </article>
+          <article class="zone-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=900&q=80"
+              alt="Командная игровая комната"
+            />
+            <div>
+              <h3>Team Room</h3>
+              <p>Изолированная зона для командных тренировок, анализа матчей и буткемпов.</p>
+              <ul>
+                <li>5-10 мест, общий экран</li>
+                <li>Голосовая изоляция и LAN-сеть</li>
+              </ul>
+              <div class="card-bottom">
+                <span>от 1500 ₽/час</span>
+                <a href="#booking">Выбрать зону</a>
+              </div>
+            </div>
+          </article>
+          <article class="zone-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=900&q=80"
+              alt="Консольная зона с большим экраном"
+            />
+            <div>
+              <h3>Console Zone</h3>
+              <p>Большой экран, удобные диваны, файтинги, спортсимы и кооперативные игры.</p>
+              <ul>
+                <li>PlayStation 5, Xbox Series X</li>
+                <li>4 геймпада, 4K TV, акустика</li>
+              </ul>
+              <div class="card-bottom">
+                <span>от 350 ₽/час</span>
+                <a href="#booking">Выбрать зону</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section specs" aria-labelledby="specs-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Железо и периферия</p>
+          <h2 id="specs-title">Станции, которым доверяют матчи</h2>
+        </div>
+        <div class="spec-grid">
+          <article class="spec-card reveal"><i data-lucide="badge-check"></i><span>RTX 4070 / RTX 4080</span></article>
+          <article class="spec-card reveal"><i data-lucide="microchip"></i><span>Intel Core i7 / Ryzen 7</span></article>
+          <article class="spec-card reveal"><i data-lucide="memory-stick"></i><span>32 GB RAM</span></article>
+          <article class="spec-card reveal"><i data-lucide="hard-drive"></i><span>NVMe SSD</span></article>
+          <article class="spec-card reveal"><i data-lucide="monitor"></i><span>Монитор 240 Гц</span></article>
+          <article class="spec-card reveal"><i data-lucide="keyboard"></i><span>Механическая клавиатура</span></article>
+          <article class="spec-card reveal"><i data-lucide="mouse"></i><span>Игровая мышь</span></article>
+          <article class="spec-card reveal"><i data-lucide="headphones"></i><span>Гарнитура 7.1</span></article>
+        </div>
+      </section>
+
+      <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Тарифы</p>
+          <h2 id="pricing-title">Пакеты под любой рейд</h2>
+        </div>
+        <div class="price-grid">
+          <article class="price-card reveal">
+            <h3>1 час</h3>
+            <p class="price">180 ₽</p>
+            <ul>
+              <li>Standard Zone</li>
+              <li>Игровой ПК и периферия</li>
+              <li>Доступ к библиотеке игр</li>
+            </ul>
+            <a class="btn btn-card" href="#booking">Забронировать</a>
+          </article>
+          <article class="price-card reveal">
+            <h3>3 часа</h3>
+            <p class="price">490 ₽</p>
+            <ul>
+              <li>Экономия на длинной сессии</li>
+              <li>Любые игры и лаунчеры</li>
+              <li>Бонус: напиток -10%</li>
+            </ul>
+            <a class="btn btn-card" href="#booking">Забронировать</a>
+          </article>
+          <article class="price-card reveal hot">
+            <span class="badge">Хит ночи</span>
+            <h3>Ночной пакет</h3>
+            <p class="price">790 ₽</p>
+            <ul>
+              <li>23:00-07:00</li>
+              <li>Standard или Pro Zone</li>
+              <li>Энергетик по спеццене</li>
+            </ul>
+            <a class="btn btn-card" href="#booking">Забронировать</a>
+          </article>
+          <article class="price-card reveal">
+            <h3>VIP-пакет</h3>
+            <p class="price">от 1200 ₽</p>
+            <ul>
+              <li>Закрытая комната</li>
+              <li>ПК Pro-класса и консоль</li>
+              <li>Приоритетное обслуживание</li>
+            </ul>
+            <a class="btn btn-card" href="#booking">Забронировать</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section games" aria-labelledby="games-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Популярные игры</p>
+          <h2 id="games-title">Заходи в любимые дисциплины</h2>
+        </div>
+        <div class="game-cloud reveal" aria-label="Список популярных игр">
+          <span>Counter-Strike 2</span>
+          <span>Dota 2</span>
+          <span>Valorant</span>
+          <span>Fortnite</span>
+          <span>PUBG</span>
+          <span>Apex Legends</span>
+          <span>GTA V</span>
+          <span>League of Legends</span>
+          <span>Minecraft</span>
+        </div>
+      </section>
+
+      <section class="section tournaments" id="tournaments" aria-labelledby="tournaments-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">LAN события</p>
+          <h2 id="tournaments-title">Ближайшие турниры</h2>
+        </div>
+        <div class="tournament-list">
+          <article class="tournament-card reveal">
+            <div class="date-chip">18 мая</div>
+            <div>
+              <h3>CS2 5x5 CyberZone Cup</h3>
+              <p>Формат: single elimination, команды до 5 игроков. Призовой фонд: 50 000 ₽.</p>
+            </div>
+            <a class="btn btn-ghost" href="#booking">Участвовать</a>
+          </article>
+          <article class="tournament-card reveal">
+            <div class="date-chip violet">25 мая</div>
+            <div>
+              <h3>Dota 2 Night Draft</h3>
+              <p>Формат: captain's mode, регистрация соло и командами. Призовой фонд: 35 000 ₽.</p>
+            </div>
+            <a class="btn btn-ghost" href="#booking">Участвовать</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section booking" id="booking" aria-labelledby="booking-title">
+        <div class="booking-copy reveal">
+          <p class="eyebrow">Онлайн бронь</p>
+          <h2 id="booking-title">Забронируй место заранее</h2>
+          <p>
+            Оставь заявку, администратор подтвердит свободное место, зону и точное время.
+            Для командных комнат лучше бронировать за 24 часа.
+          </p>
+          <div class="portfolio-note">Демонстрационный проект для портфолио</div>
+        </div>
+        <form class="booking-form reveal" data-booking-form>
+          <label>
+            Имя
+            <input name="name" type="text" placeholder="Ваше имя" required />
+          </label>
+          <label>
+            Телефон
+            <input name="phone" type="tel" placeholder="+7 (___) ___-__-__" required />
+          </label>
+          <label>
+            Дата
+            <input name="date" type="date" required />
+          </label>
+          <label>
+            Время
+            <input name="time" type="time" required />
+          </label>
+          <label>
+            Количество человек
+            <input name="people" type="number" min="1" max="10" value="1" required />
+          </label>
+          <label>
+            Выбранная зона
+            <select name="zone" required>
+              <option value="">Выберите зону</option>
+              <option>Standard Zone</option>
+              <option>Pro Zone</option>
+              <option>VIP Room</option>
+              <option>Team Room</option>
+              <option>Console Zone</option>
+            </select>
+          </label>
+          <label class="full">
+            Комментарий
+            <textarea name="comment" rows="4" placeholder="Игра, пожелания, состав команды"></textarea>
+          </label>
+          <button class="btn btn-primary full" type="submit">Забронировать</button>
+          <p class="form-status" data-form-status aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="section gallery" aria-labelledby="gallery-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Атмосфера клуба</p>
+          <h2 id="gallery-title">Неон, железо и командный вайб</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item large reveal">
+            <img
+              src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=1100&q=80"
+              alt="Игровой зал CyberZone Arena"
+            />
+            <figcaption>Игровой зал</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=80"
+              alt="VIP-комната с подсветкой"
+            />
+            <figcaption>VIP-комната</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=900&q=80"
+              alt="Игровое рабочее место"
+            />
+            <figcaption>Рабочее место</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=900&q=80"
+              alt="Турнирная зона клуба"
+            />
+            <figcaption>Турнирная зона</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80"
+              alt="Стойка администратора"
+            />
+            <figcaption>Стойка администратора</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section reviews" aria-labelledby="reviews-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Отзывы</p>
+          <h2 id="reviews-title">Игроки возвращаются за атмосферой</h2>
+        </div>
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <p class="stars">★★★★★</p>
+            <blockquote>Понравилась Pro Zone: высокий FPS, кресла удобные, админы быстро помогли с настройками.</blockquote>
+            <cite>Артем, CS2</cite>
+          </article>
+          <article class="review-card reveal">
+            <p class="stars">★★★★★</p>
+            <blockquote>Брали Team Room на тренировку. Тихо, мощные ПК, команда спокойно отыграла праки.</blockquote>
+            <cite>Никита, Dota 2</cite>
+          </article>
+          <article class="review-card reveal">
+            <p class="stars">★★★★☆</p>
+            <blockquote>Классная ночная смена, приятный свет и нормальный интернет. Для Valorant место отличное.</blockquote>
+            <cite>Мария, Valorant</cite>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Контакты</p>
+          <h2 id="contacts-title">CyberZone Arena рядом</h2>
+          <address>г. Екатеринбург, ул. Киберспорта, 24</address>
+          <p><a href="tel:+73431234567">+7 (343) 123-45-67</a></p>
+          <p>Ежедневно: 10:00-06:00, ночные пакеты по расписанию</p>
+          <div class="socials">
+            <a href="#" aria-label="Telegram">Telegram</a>
+            <a href="#" aria-label="VK">VK</a>
+            <a href="#" aria-label="WhatsApp">WhatsApp</a>
+          </div>
+          <a class="btn btn-primary" href="https://maps.google.com/?q=Екатеринбург, улица Киберспорта 24">
+            Как добраться
+          </a>
+        </div>
+        <div class="map-block reveal" aria-label="Карта с адресом клуба">
+          <div class="map-grid-lines"></div>
+          <div class="map-pin">
+            <span>CyberZone Arena</span>
+            <small>ул. Киберспорта, 24</small>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 CyberZone Arena</span>
+      <span>Демонстрационный проект для портфолио веб-дизайнера / разработчика</span>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
